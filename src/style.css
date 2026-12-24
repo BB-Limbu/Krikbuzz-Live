@@ -56,3 +56,75 @@ button {
   border-radius: 10px;
   font-size: 21px;
 }
+.top-actions {
+  display: flex;
+  align-items: center;
+  gap: 18px;
+}
+.live-pill,
+.guest-label,
+.score-meta,
+.score-footer,
+.eyebrow,
+.tiny,
+.count,
+footer {
+  font-family: "DM Mono", monospace;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+  font-size: 10px;
+}
+.live-pill {
+  color: #c7f36b;
+  display: flex;
+  align-items: center;
+  gap: 7px;
+}
+.live-pill i,
+.live-label i {
+  width: 7px;
+  height: 7px;
+  border-radius: 50%;
+  background: #c7f36b;
+  display: inline-block;
+  box-shadow: 0 0 10px #c7f36b;
+}
+.live-pill.muted {
+  color: #9aa8b4;
+}
+.live-pill.muted i {
+  background: #9aa8b4;
+  box-shadow: none;
+}
+.text-button {
+  border: 0;
+  background: none;
+  color: #b8c4ce;
+  font-size: 12px;
+}
+.hero {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 55px 0 42px;
+}
+.eyebrow {
+  color: #c7f36b;
+  font-size: 9px;
+  font-weight: 500;
+}
+.hero h1 {
+  font: 700 clamp(42px, 7vw, 70px)/0.98 "Space Grotesk";
+  letter-spacing: -3px;
+  margin: 16px 0;
+}
+.hero h1 em {
+  color: #c7f36b;
+  font-style: normal;
+}
+.hero p,
+.muted-copy {
+  color: #9aabb9;
+  font-size: 13px;
+  line-height: 1.6;
+}
