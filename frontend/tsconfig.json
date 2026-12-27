@@ -27,6 +27,7 @@
         "./src/*"
       ]
     },
+    "esModuleInterop": true
     //"esModuleInterop": true
     //"esModuleInterop": true
   },
