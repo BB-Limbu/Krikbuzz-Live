@@ -59,7 +59,7 @@ Open http://localhost:3000. The backend listens on http://localhost:4000. The de
 - `POST /api/matches/:id/simulate` (admin only)
 - WebSocket: `/ws?matchId=demo&since=0`
 
-## Demo accounts
+##  accounts
 Create an account using an email listed in `ADMIN_EMAILS` to get admin access. All other signups are fans. There is no hard-coded admin password.
 
 ## Notes
