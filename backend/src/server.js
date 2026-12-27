@@ -76,12 +76,10 @@ app.post(
       typeof name !== "string" ||
       name.trim().length < 2
     )
-      return res
-        .status(400)
-        .json({
-          error:
-            "Provide a valid email, a name (2+ characters), and password (8+ characters).",
-        });
+      return res.status(400).json({
+        error:
+          "Provide a valid email, a name (2+ characters), and password (8+ characters).",
+      });
     const normalized = email.toLowerCase().trim();
     if (await User.exists({ email: normalized }))
       return res.status(409).json({ error: "Email is already registered." });
@@ -178,11 +176,9 @@ app.post(
       over,
     });
     if (started)
-      return res
-        .status(409)
-        .json({
-          error: "This over has already started; predictions are locked.",
-        });
+      return res.status(409).json({
+        error: "This over has already started; predictions are locked.",
+      });
     try {
       const prediction = await Prediction.create({
         matchId: req.params.id,
@@ -250,14 +246,12 @@ app.get(
       .populate("userId", "name")
       .lean();
     res.json({
-      messages: messages
-        .reverse()
-        .map((m) => ({
-          id: m._id,
-          name: m.userId?.name || m.name,
-          text: m.text,
-          createdAt: m.createdAt,
-        })),
+      messages: messages.reverse().map((m) => ({
+        id: m._id,
+        name: m.userId?.name || m.name,
+        text: m.text,
+        createdAt: m.createdAt,
+      })),
     });
   }),
 );
@@ -388,7 +382,7 @@ export async function simulateBall(matchId = "demo") {
     const saved = await Ball.create(ball);
     const event = { type: "ball", ...saved.toObject() };
     await publishEvent(event);
-    // AI generation has completed here, but it is not on the critical path of any subsequent delivery.
+
     await scoreCompletedOvers(matchId);
     return event;
   } finally {
