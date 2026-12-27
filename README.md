@@ -1,4 +1,4 @@
-# Krickbuzz Live
+# Krikbuzz Live
 
 A mobile-first live cricket  app with a Next.js client, Express/MongoDB API, native WebSocket fan-out, an always-running `demo` match simulator, predictions, leaderboard, chat moderation, and optional Gemini AI.
 
