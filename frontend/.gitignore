@@ -3,4 +3,5 @@ trace/
 .env.local/
 *.log
 cache/
+.env.local.example
 
