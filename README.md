@@ -67,4 +67,4 @@ Create an account using an email listed in `ADMIN_EMAILS` to get admin access. A
 - Predictions lock as soon as the first delivery of the target over is stored.
 - Legal-ball count excludes wides and no-balls; byes/leg-byes are legal deliveries.
 - AI calls are deliberately fire-and-forget and never delay ball persistence or WebSocket delivery.
-- The simulator is a demo generator, not a live sports data provider.
+
