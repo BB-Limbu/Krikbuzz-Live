@@ -223,7 +223,7 @@ export default function Home() {
       <main className="shell">
         <header className="topbar">
           <div className="brand">
-            Krickbuzz <span>Live.</span>
+            Krikbuzz <span>Live.</span>
           </div>
           <div className="live">MATCH CENTRE</div>
         </header>
