@@ -1,3 +1,6 @@
+
+
+# Dependencies
 node_modules/
 .env/
 .env.local/
@@ -6,11 +9,8 @@ node_modules/
 *.log
 .DS_Store
 
-# Dependencies
-node_modules/
 
 # Next.js build output
-.next/
 out/
 
 # Environment variables
