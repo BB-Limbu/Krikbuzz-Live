@@ -1,7 +1,7 @@
 "use client";
 import { useCallback, useEffect, useMemo, useRef, useState } from "react";
 
-const API = process.env.NEXT_PUBLIC_API_URL || "http://localhost:4000";
+const API = process.env.NEXT_PUBLIC_API_URL || "https://krikbuzz-live-peach-one.vercel.app/";
 const WS = process.env.NEXT_PUBLIC_WS_URL || "ws://localhost:4000";
 type User = { id: string; name: string; email: string; role: string };
 type Ball = {
